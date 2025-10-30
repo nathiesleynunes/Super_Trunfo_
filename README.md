@@ -5,7 +5,7 @@ Compare atributos entre duas cidades e descubra quem vence cada rodada!
 
 ---
 
-## 🚀 Como funciona
+## Como funciona
 
 O jogo apresenta **duas cartas fixas** (São Paulo e Rio de Janeiro).  
 Você escolhe **dois atributos diferentes** para comparar e o programa mostra qual cidade vence com base na soma dos dois atributos escolhidos.
@@ -20,7 +20,7 @@ Você escolhe **dois atributos diferentes** para comparar e o programa mostra qu
 
 ---
 
-## 🧮 Regras do jogo
+## Regras do jogo
 
 - O jogador escolhe **dois atributos diferentes** para comparar.  
 - A cidade com **maior soma dos dois atributos** vence a rodada.  
@@ -29,9 +29,9 @@ Você escolhe **dois atributos diferentes** para comparar e o programa mostra qu
 
 ---
 
-## ⚙️ Como compilar e executar
+## Como compilar e executar
 
-### 🪟 **No Windows**
+### **No Windows**
 
 1. **Instale o compilador C (MinGW):**
    - Baixe: [https://sourceforge.net/projects/mingw/](https://sourceforge.net/projects/mingw/)
@@ -52,7 +52,7 @@ Você escolhe **dois atributos diferentes** para comparar e o programa mostra qu
    ```bash
    super_trunfo
 
-### 🐧 **No Linux / macOS**
+### **No Linux / macOS**
 
 1. **Instale o GCC (se ainda não tiver):**
    ```bash
@@ -69,7 +69,7 @@ Você escolhe **dois atributos diferentes** para comparar e o programa mostra qu
    ```bash
    ./super_trunfo
 
-# 👨‍💻 Autor
+# Autor
 
 Desenvolvido por Nathiesley Nunes Assunção
 
